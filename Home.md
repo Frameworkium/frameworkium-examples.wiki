@@ -1,5 +1,7 @@
 **Frameworkium** is a template designed to get up and running quickly with Selenium and Appium. By abstracting away the complex setup and configuration, Frameworkium enables you to write more reliable and maintainable automated tests which you can run against multiple platforms and browsers with ease.
 
+**Important:** The frameworkium core code has been moved away from this repository and is bundled as a dependancy inside this project. This is to allow version control. Download this project and import it into your preferred IDE, and the frameworkium code will automatically be included.
+
 ## Getting Started
 
 Clone this project and (if you want to run via phantomJS or chrome) ensure [PhantomJS](http://phantomjs.org) and [chrome-driver](https://sites.google.com/a/chromium.org/chromedriver/) are on your path.
