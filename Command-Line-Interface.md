@@ -82,7 +82,7 @@ mvn clean verify -Dsauce=true -Dplatform=ios -Dbrowser=safari -DplatformVersion=
 Running mobile web tests on BrowserStack iOS iPad Air (real device):
 
 ```bash
-export BROWSER_STACK_USERNAME=<username>
+export BROWSER_STACK_USER=<username>
 export BROWSER_STACK_ACCESS_KEY=<access_key>
 mvn clean verify -DbrowserStack=true -Dbrowser=ios -Ddevice="iPad Air"
 ```
