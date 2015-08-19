@@ -22,6 +22,10 @@ Property | Description | Values
 ` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os_version' when running with BrowserStack. | e.g. ` 5.0 `
 ` device `| The device on which you wish to run remote tests. If not using SauceLabs or BrowserStack, can be specified with the `-Dbrowser=chrome` parameter to instigate a Chrome browser emulator of the specified device. | ` iPhone `, ` iPad `, ` iPhone Retina 4-inch `, ` Galaxy S4 `, etc….
 
+### Remote Supported Devices/Platforms
+BrowserStack: https://www.browserstack.com/list-of-browsers-and-platforms
+SauceLabs: https://saucelabs.com/platforms
+
 ## Jira/Zephyr/Test Result Logging Integrations:
 
 Property | Description | Values 
