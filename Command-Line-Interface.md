@@ -4,7 +4,7 @@ Tests can be executed by running `mvn clean verify` followed by any properties y
 
 Property | Description | Values 
 ----|------|------
-` browser `|  The browser on which you wish to run the tests. Defaults to `firefox` if not specified. | ` firefox `, ` chrome `, ` safari `, ` ie `, ` opera `, ` phantomjs `, ` android ` 
+` browser `|  The browser on which you wish to run the tests. Defaults to `firefox` if not specified. | ` firefox `, ` chrome `, ` safari `, ` ie `, ` opera `, ` phantomjs `
 ` browserVersion `| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid, Sauce Labs or BrowserStack | e.g. ` 8.0 `
 ` groups `| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ` checkintest `
 ` test ` | The test class, or list of test classes (separated by commas), to run. Can include wildcards. | ` TflLoginWebTests,Heroku* `
@@ -18,9 +18,9 @@ Property | Description | Values
 ----|------|------
 ` browserStack `| Must be set to true if you wish to run on BrowserStack. Defaults to false. | ` true `, ` false `
 ` sauce `| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ` true `, ` false `
-` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os' when running with BrowserStack. | e.g. ` windows `, ` ios `, ` android `
+` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os' when running with BrowserStack. | e.g. ` windows `, ` ios `, ` android `, ` OSX `
 ` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os_version' when running with BrowserStack. | e.g. ` 5.0 `
-` device `| The device on which you wish to run remote tests. If not using SauceLabs or BrowserStack, can be specified with the `-Dbrowser=chrome` parameter to instigate a Chrome browser emulator of the specified device. | ` iPhone Simulator `, ` iPad Simulator `, ` iPhone Retina 4-inch `, ` Android Emulator `, ` Galaxy S4 `, etc….
+` device `| The device on which you wish to run remote tests. If not using SauceLabs or BrowserStack, can be specified with the `-Dbrowser=chrome` parameter to instigate a Chrome browser emulator of the specified device. | ` iPhone `, ` iPad `, ` iPhone Retina 4-inch `, ` Galaxy S4 `, etc….
 
 ## Jira/Zephyr/Test Result Logging Integrations:
 
