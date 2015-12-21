@@ -31,4 +31,3 @@
 - [JavaScript Tricks](http://github.com/robertgates55/frameworkium/wiki/JavaScript-Tricks)
 
 ---
-- # Advance Tricks
