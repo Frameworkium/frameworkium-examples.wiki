@@ -1,0 +1,95 @@
+# Handling multiple test environments
+#### Problem
+My team maintains multiple staging environments for different purpose within the same project.    
+Each URL is the same website, just hosted on different servers.        
+I want to cater for all these different URLs of the same test website.    
+I do not want to hardcode or maintain different code base for each URL.
+          
+Example:   
+***staging environment #1***    
+http.staging1/welcome.com
+
+***staging environment #2***    
+http.staging2/welcome.com
+
+#### Solution
+In order to cater to multiple URLs of the same project, we store the URLs in a properties file and feed them in  with ```getResourcesAsStream```. In the same vein, we could use the properties file to store other details as well such as login credentials
+
+#####Create a properties file 
+The properties file must be in your */resources* folder. In your properties file, define the key and value pair
+```java
+//config.properties file
+key1.baseURL=http.staging1/
+key1.username=ninja
+key1.password=turtle
+
+key2.baseURL=http.staging2/
+key2.username=rick
+key2.password=morty
+
+//add more keys as needed
+```
+#####Create config property reader
+```java
+public class Config {
+    private static final Properties properties = new Properties();
+    private static final String environmentPrefix;
+
+    /* initialise data, the key defaults to this */
+    static {
+        initPropertiesFromFile();
+        environmentPrefix = System.getProperty("environmentKey", "key1") + ".";
+    }
+
+    private static void initPropertiesFromFile() {
+        try (InputStream stream =
+                     Config.class.getResourceAsStream("/config.properties")) {
+            properties.load(stream);
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    private static String getProperty(String s) {
+        return properties.getProperty(environmentPrefix + s);
+    }
+
+    /* getters for environment properties */
+
+    public static String getBaseURL() {
+        return getProperty("baseURL");
+    }
+
+    public static String getUsername() {
+        return getProperty("username");
+    }
+
+    public static String getPassword() {
+        return getProperty("password");
+    }
+```
+
+##### Use the values from the Config 
+---
+```java
+    @Step("Navigate to XYZ Page")
+    public static XYZPage open() {
+        return PageFactory.newInstance(XYZPage.class,
+                Config.getBaseURL() + "welcome.com");
+    }
+```
+---
+```java
+      XYZPage xyzPage = XYZPage.open();
+      xYZPage.typeNameTextBox(Config.getUsername())
+             .then().typePasswordTextBox(Config.getPassword())
+             .then().clickLoginButton();
+```
+---
+#####Specify which environment to use via command line
+Specify the environment to use via commandline 
+```
+mvn -clean -verify -DenvironmentKey=key1
+OR
+mvn -clean -verify -DenvironmentKey=key2 
+```
