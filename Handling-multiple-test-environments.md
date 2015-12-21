@@ -12,7 +12,7 @@ http.staging1/welcome.com
 http.staging2/welcome.com
 
 #### Solution
-In order to cater to multiple URLs of the same project, we store the URLs in a properties file and feed them in  with ```getResourcesAsStream```. In the same vein, we could use the properties file to store other details as well such as login credentials
+In order to cater to multiple URLs of the same project, we store the URLs in a properties file and feed them in  with ```getResourcesAsStream```. In the same vein, we could use the properties file to store other details such as login credentials
 
 #####Create a properties file 
 The properties file must be in your */resources* folder. In your properties file, define the key and value pair
@@ -28,7 +28,7 @@ key2.password=morty
 
 //add more keys as needed
 ```
-#####Create config property reader
+#####Create a config property reader
 ```java
 public class Config {
     private static final Properties properties = new Properties();
