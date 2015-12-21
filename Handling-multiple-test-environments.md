@@ -1,4 +1,3 @@
-# Handling multiple test environments
 #### Problem
 My team maintains multiple staging environments for different purpose within the same project.    
 Each URL is the same website, just hosted on different servers.        
