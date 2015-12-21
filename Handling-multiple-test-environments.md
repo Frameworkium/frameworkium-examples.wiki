@@ -34,7 +34,7 @@ public class Config {
     private static final Properties properties = new Properties();
     private static final String environmentPrefix;
 
-    /* initialise data, the key defaults to this */
+    /* initialise data, the key defaults to this when none is specified at command line */
     static {
         initPropertiesFromFile();
         environmentPrefix = System.getProperty("environmentKey", "key1") + ".";
