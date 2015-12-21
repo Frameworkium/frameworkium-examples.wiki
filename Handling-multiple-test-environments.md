@@ -6,10 +6,10 @@ I do not want to hardcode or maintain different code base for each URL.
           
 Example:   
 ***staging environment #1***    
-http.staging1/welcome.com
+[http.staging1/welcome.com] (https://github.com/robertgates55/frameworkium/wiki/Handling-multiple-test-environments)
 
 ***staging environment #2***    
-http.staging2/welcome.com
+[http.staging2/welcome.com] (https://github.com/robertgates55/frameworkium/wiki/Handling-multiple-test-environments)
 
 #### Solution
 In order to cater to multiple URLs of the same project, we store the URLs in a properties file and feed them in  with ```getResourcesAsStream```. In the same vein, we could use the properties file to store other details such as login credentials
