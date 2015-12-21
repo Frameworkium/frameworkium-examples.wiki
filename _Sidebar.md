@@ -30,4 +30,6 @@
 
 - [JavaScript Tricks](http://github.com/robertgates55/frameworkium/wiki/JavaScript-Tricks)
 
+- [Handling multiple test environments] (https://github.com/robertgates55/frameworkium/wiki/Handling-multiple-test-environments)
+
 ---
