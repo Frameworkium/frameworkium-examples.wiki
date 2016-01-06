@@ -3,6 +3,9 @@
 - [Home & Getting started](http://github.com/robertgates55/frameworkium/wiki/home)
 
 - [Step by Step Setup](https://github.com/robertgates55/frameworkium/wiki/Step-by-Step)
+  - IDE
+    - Eclipse
+    - Intellij
 
 - [Command Line Interface](http://github.com/robertgates55/frameworkium/wiki/Command-Line-Interface)
 
