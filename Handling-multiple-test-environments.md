@@ -84,7 +84,7 @@ public class Config {
 ```
 ---
 #####Specify which environment to use via command line when executing tests
-Specify the environment to use via commandline 
+Choose which environment to run your test in by specifying  the corresponding "key"
 ```
 mvn -clean -verify -DenvironmentKey=key1
 OR
