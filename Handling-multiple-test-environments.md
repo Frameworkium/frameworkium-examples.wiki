@@ -1,8 +1,6 @@
 #### Problem
-My team maintains multiple staging environments for different purpose within the same project.    
-Each URL is the same website, just hosted on different servers.        
-I want to cater for all these different URLs of the same test website.    
-I do not want to hardcode or maintain different code base for each URL.
+When a team have multiple staging environments for different purpose within the same project, we face the problem where the test websites has different URLs but are essentially the same thing. This poses a problem that leads to having multiple copies of code that handles each URL.
+Here is how to have all of the different URLs in one, easy to maintain place.
           
 Example:   
 ***staging environment #1***    
