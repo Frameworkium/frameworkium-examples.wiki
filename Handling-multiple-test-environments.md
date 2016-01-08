@@ -15,8 +15,8 @@ In order to cater to multiple URLs of the same project, we store the URLs in a p
 #####Create a properties file 
 The properties file must be in your */resources* folder. In your properties file, define the key and value pair for each URL and any other information.     
 In this case,    
-key1 points to htpp://staging1
-key2 points to htpp"//staging2
+key1 points to htpp://staging1   
+key2 points to htpp://staging2   
 ```
 //config.properties file
 key1.baseURL=http://staging1/
