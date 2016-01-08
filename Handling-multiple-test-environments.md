@@ -66,7 +66,7 @@ public class Config {
     }
 ```
 
-##### Use the values from the Config 
+##### Use the values from the Config in the Page Object/Test
 ---
 ```java
     @Step("Navigate to XYZ Page")
@@ -83,7 +83,7 @@ public class Config {
              .then().clickLoginButton();
 ```
 ---
-#####Specify which environment to use via command line
+#####Specify which environment to use via command line when executing tests
 Specify the environment to use via commandline 
 ```
 mvn -clean -verify -DenvironmentKey=key1
