@@ -2,7 +2,7 @@
 When a team have multiple staging environments for different purpose within the same project, we face the problem where the test websites has different URLs but are essentially the same thing. This poses a problem that leads to having multiple copies of code that handles each URL.
 Here is how to have all of the different URLs in one, easy to maintain place.
           
-Example:   
+Example of 2 staging environments with the same website:   
 ***staging environment #1***    
 [http://staging1/welcome.com] (https://github.com/robertgates55/frameworkium/wiki/Handling-multiple-test-environments)
 
