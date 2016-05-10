@@ -2,7 +2,7 @@
 
 **Important:** The frameworkium core code has been moved away from this repository and is bundled as a dependancy inside this project. This is to allow version control. Download this project and import it into your preferred IDE, and the frameworkium code will automatically be included.
 
-Frameworkium-core repo: https://github.com/robertgates55/frameworkium-core
+Frameworkium-core repo _(if required!)_: https://github.com/robertgates55/frameworkium-core
 
 ## Getting Started
 
