@@ -1,6 +1,6 @@
 # Extend BaseTest
 
-Test classes must extend com.frameworkium.tests.internal.BaseTest. This handles the setup and teardown of the WebDriver / AppiumDriver sessions.
+Test classes must extend `com.frameworkium.tests.internal.BaseTest`. This handles the `setup` and `teardown` of the WebDriver / AppiumDriver sessions.
 
 For example:
 ```java
