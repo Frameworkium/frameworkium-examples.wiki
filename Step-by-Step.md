@@ -14,7 +14,7 @@ You can either:
 **OR** install:
 
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
-* [Java (JDK 7 or 8)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Java (JDK 8)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
  * Set your JAVA_HOME environment variable to be the location of your JDK e.g. `C:\Program Files\Java\jdk1.8.0_40`
 * [git](http://git-scm.com/downloads)
 * [eclipse](https://www.eclipse.org/downloads/)
@@ -27,21 +27,33 @@ either:
  1. Clone the latest `git clone https://github.com/robertgates55/frameworkium`
  2. Create a branch for your work `git checkout -b my_branch_name`
   * Tip: Understand [how to use git](http://git-scm.com/book/en/v2)
+ 3. Look to store 
 
 or:
  1. Download the frameworkium-master zip file
  2. Extract the zip
+ 3. Make sure you put your code in version control!
 
 ### Eclipse Configuration
-* Import `eclipse-formatter.xml` in `Window -> Preferences -> Java -> Code Style -> Formatter`
+* Use IntelliJ
+or
 * Enable **Save Actions** in `Window -> Preferences -> Java -> Editor -> Save Actions`
 * Install TestNG `Help -> Eclipse Marketplace`. Search for TestNG and install
  * Tip: If your environment uses a proxy to connect to the internet, you'll need to configure proxy settings in eclipse > preferences > general > network connections
 
 ### Import Project
-1. Import Frameworkium into Eclipse: `File -> Import` then select **Existing Maven Projects** and find your local frameworkium
+
+Import Frameworkium into **IntelliJ**:
+
+1. `File -> new -> Project from existing sources` select the `pom.xml` file.
+  * Wait for maven to download the project dependencies
+
+Import Frameworkium into **Eclipse**:
+
+1. `File -> Import` then select **Existing Maven Projects** and find your local frameworkium
  * Wait for maven to download the project dependencies
-  * Tip: If your environment uses a proxy to connect to the internet, you'll need to configure MAVEN's proxy settings, by editing the maven settings file (found in your maven folder) - to enable maven to get out to the internet to download the dependencies
+  
+ * Tip: If your environment uses a proxy to connect to the internet, you'll need to configure MAVEN's proxy settings, by editing the maven settings file (found in your maven folder) - to enable maven to get out to the internet to download the dependencies
  
 ### Sanity Check
 1. Expand the project to the 'tests' level
