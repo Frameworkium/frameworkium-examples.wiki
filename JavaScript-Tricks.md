@@ -38,9 +38,10 @@ public void tryAnUpload(File fileToUpload)
   String cssSelector = "div#upload-button input";
 
   //Use Javascript executor to make the input button visible
-  this.executeJS("document.querySelector('" + cssSelector + "').style.width = '200px'");
-  this.executeJS("document.querySelector('" + cssSelector + "').style.height = '10px'");
-  this.executeJS("document.querySelector('" + cssSelector + "').style.opacity = '100'");
+  //'super' as it's using a method on the superclass (BasePage)
+  super.executeJS("document.querySelector('" + cssSelector + "').style.width = '200px'");
+  super.executeJS("document.querySelector('" + cssSelector + "').style.height = '10px'");
+  super.executeJS("document.querySelector('" + cssSelector + "').style.opacity = '100'");
 
   //Send the file path directly to the input button via sendKeys - this performs the upload
   uploadInput.sendKeys(fileToUpload.getAbsolutePath());
