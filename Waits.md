@@ -29,6 +29,8 @@ public Page clickInitiallyHiddenButton()
 }
 ```
 
-`ExpectedConditions` has lots of methods to help your waits - eg `elementToBeSelected()`, `titleContains()`, `textToBePresentInElement()`, `textToBePresentInElementValue()`, etc etc - see [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html) for the full list
+`ExpectedConditions` has lots of methods to help your waits - e.g. `elementToBeSelected()`, `titleContains()`, `textToBePresentInElement()`, `textToBePresentInElementValue()`, etc. - see [here](https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html) for the full list
 
-NB - by default, frameworkium does not use selenium's implicit wait functionality. This is to try & encourage a more judicious use of waits, ensure tests fail fast, and aid debugging - "timed out waiting for visibility of elementa " is a much more obvious error message than "errored while clicking element a", for example.
+We have introduced our own extension to `ExpectedConditions` called `ExtraExpectedConditions`.
+
+NB - Unfortunately Framworkium has implicit waits due to our use of HtmlElements. Ideally we wouldn't to try and encourage a more judicious use of waits, ensure tests fail fast, and aid debugging - "timed out waiting for visibility of element a" is a much more obvious error message than "error while clicking element a", for example.
