@@ -2,7 +2,7 @@
 
 **Important:** The frameworkium core code has been moved away from this repository and is bundled as a dependancy inside this project. This is to allow version control. Download this project and import it into your preferred IDE, and the frameworkium code will automatically be included.
 
-Frameworkium-core repo _(if required!)_: https://github.com/robertgates55/frameworkium-core
+Frameworkium-core repo _(if required!)_: https://github.com/Frameworkium/frameworkium-core
 
 ## Getting Started
 
@@ -28,7 +28,7 @@ export SAUCE_ACCESS_KEY=<access_key>
 mvn clean verify -Dplatform=ios -Dbrowser=safari -Dsauce=true 
 ```
 
-A full list of commands can be found on the [Command Line Interface](https://github.com/robertgates55/frameworkium/wiki/Command-Line-Interface) page.
+A full list of commands can be found on the [Command Line Interface](https://github.com/Frameworkium/frameworkium/wiki/Command-Line-Interface) page.
 
 After running your tests, you can generate an [Allure](http://allure.qatools.ru) test report by simply running:
 
