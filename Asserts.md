@@ -4,7 +4,7 @@
 
 Google Truth - `assertThat`
 
-Many assert libraries (junit, testng etc) are available, but we recommend using google's [Truth](https://google.github.io/truth/) library - it's nice and flexible, produces far more verbose assertion errors, and is already in the frameworkium pom - just `import static com.google.common.truth.Truth.*;` at the top of your test.
+Many assert libraries are available, but we recommend using Google's [Truth](https://google.github.io/truth/) library - it's nice and flexible, produces far more verbose assertion errors, and is already part of frameworkium - just `import static com.google.common.truth.Truth.assertThat;` at the top of your test.
 
 Some examples:
 
@@ -29,4 +29,4 @@ assertThat(aMap).containsEntry("foo", "bar");                   // has a key, wi
 assertThat(aMap).doesNotContainEntry("foo", "Bar");             // does not have the given entry
 ```
 
-See [here](http://google.github.io/truth/usage/#built-in-propositions) for many many more examples
+See [here](http://google.github.io/truth/usage/#built-in-propositions) for many many more examples.
