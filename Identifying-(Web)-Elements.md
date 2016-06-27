@@ -1,4 +1,4 @@
-As per the examples on the [Page Objects](https://github.com/robertgates55/frameworkium/wiki/Page-Objects) page, we identify elements on Web pages using the @FindBy annotation, and passing in selector strings.
+As per the examples on the [Page Objects](https://github.com/Frameworkium/frameworkium/wiki/Page-Objects) page, we identify elements on Web pages using the @FindBy annotation, and passing in selector strings.
 
 Try to pick selectors that are:
 * least likely to change
